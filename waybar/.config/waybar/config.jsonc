@@ -4,10 +4,10 @@
     // "position": "bottom", // Waybar position (top|bottom|left|right)
     "height": 35, // Waybar height (to be removed for auto height)
     "modules-left": [
-
+      "clock"
     ],
     "modules-center": [
- 
+       "hyprland/workspaces"
     ],
     "modules-right": [
         "mpd",
@@ -16,47 +16,23 @@
         "power-profiles-daemon",
         "cpu",
         "memory",
-        "temperature",
-        "clock"
+        "temperature"
     ],
-    // Modules configuration
-    // "sway/workspaces": {
-    //     "disable-scroll": true,
-    //     "all-outputs": true,
-    //     "warp-on-scroll": false,
-    //     "format": "{name}: {icon}",
-    //     "format-icons": {
-    //         "1": "",
-    //         "2": "",
-    //         "3": "",
-    //         "4": "",
-    //         "5": "",
-    //         "urgent": "",
-    //         "focused": "",
-    //         "default": ""
-    //     }
-    // },
-    "niri/workspaces": {
-        "format": "{icon} {windows}",
-        "format-window-separator": " ",
-        "window-rewrite-default": "",
-        "window-rewrite": {
-            "app_id<firefox>": "",
-            "app_id<dolphin>": "",
-            "app_id<org.gnome.Nautilus>": "",
-            "app_id<thunar>": "",
-            "app_id<foot>": ""
-        },
-        "format-icons": {
-            "1": "1",
-            "2": "2",
-            "3": "3",
-            "4": "4",
-            "5": "5",
-            "active": "",
-            "default": ""
-        }
-    },
+   "hyprland/workspaces": {
+      "disable-scroll": true,
+      "all-outputs": true,
+      "cursor": true,
+      "format": "{icon}",
+      "format-icons": {
+         "default": "",
+         "empty": "",
+         "focused": "",
+	       "active": ""
+      },
+      "persistent-workspaces": {
+         "*": 10
+      }
+   },
     "keyboard-state": {
         "numlock": true,
         "capslock": true,

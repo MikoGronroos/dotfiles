@@ -5,7 +5,7 @@
 }
 
 window#waybar {
-   background-color: rgba(255, 206, 216, 0.8);
+   background: transparent;
 }
 
 button {
@@ -87,7 +87,8 @@ button:hover {
 }
 
 #clock {
-    background-color: #64727D;
+    background-color: #FFCED8;
+    color: red;
 }
 
 

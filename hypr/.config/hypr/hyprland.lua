@@ -47,7 +47,7 @@ local menu = "rofi -show run"
 hl.on("hyprland.start", function () 
 --   hl.exec_cmd(terminal)
 --   hl.exec_cmd("nm-applet")
-	hl.exec_cmd("mpvpaper -o '--loop-playlist' ALL ~/Documents/Wallpapers/wallpaper3.mp4")
+	hl.exec_cmd("mpvpaper -s -o 'hwdec=auto cache=no demuxer-readahead-secs=1 no-audio loop-file=inf' ALL ~/Documents/Wallpapers/wallpaper3_1080p.mp4")
 	hl.exec_cmd("waybar")
 
     end)
